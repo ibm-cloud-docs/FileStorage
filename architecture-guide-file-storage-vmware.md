@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-30"
 
 keywords: Classic File Storage, provisioning File Storage for VMware, NFS, File Storage, vmware,
 
@@ -48,7 +48,7 @@ When you order {{site.data.keyword.filestorage_short}}, consider the following i
    The throughput calculation is IOPS x 16 KB. IOPS is measured based on a 16-KB block size with a 50-50 read/write mix. Increasing block size increases the throughput but decreases IOPS. For example, doubling the block size to 32-KB blocks maintains the maximum throughput but halves the IOPS.
    {: note}
 
-- NFS uses many extra file control operations such as `lookup`, `getattr`, and `readdir`. These operations in addition to read/write operations can count as IOPS and vary by operation type and NFS version.
+- NFS uses many other file control operations such as `lookup`, `getattr`, and `readdir`. These operations in addition to read/write operations can count as IOPS and vary by operation type and NFS version.
 
 - Both NFSv3 and NFSv4.1 are supported in the {{site.data.keyword.cloud}} environment. However, the use NFSv3 is preferred due to its different file locking mechanism. NFSv4.1 must quiesce all operations and then complete lock reclamation, thus protocol issues can occur during network events.
 
@@ -59,7 +59,7 @@ When you order {{site.data.keyword.filestorage_short}}, consider the following i
 
 - To avoid storage disconnection during path-failover {{site.data.keyword.IBM}} recommends installing VMware&reg; tools, which set an appropriate timeout value. Don't change the value because the default setting is sufficient to make sure that your VMware&reg; host doesn't lose connectivity.
 
-- {{site.data.keyword.filestorage_short}} allows administrators to set snapshot schedules that create and delete snapshot copies automatically for each storage volume. You can also create extra snapshot schedules (hourly, daily, weekly) for automatic snapshots and manually create ad hoc snapshots for business continuity and disaster recovery (BCDR) scenarios. Automatic alerts are delivered through the {{site.data.keyword.cloud}} console to the volume owner for the retained snapshots and space used. Snapshot space is required to use snapshots. Space can be purchased on the initial volume order or after the initial provisioning. Restoring the {{site.data.keyword.filestorage_short}} volume requires powering off all the virtual machines (VMs). The volume needs to be temporarily unmounted from the ESXi host to avoid any data corruption during the process. For more information, see the [snapshots](/docs/FileStorage?topic=FileStorage-snapshots) article.
+- {{site.data.keyword.filestorage_short}} allows administrators to set snapshot schedules that create and delete snapshot copies automatically for each storage volume. You can also create more snapshot schedules (hourly, daily, weekly) for automatic snapshots and manually create ad hoc snapshots for business continuity and disaster recovery (BCDR) scenarios. Automatic alerts are delivered through the {{site.data.keyword.cloud}} console to the volume owner for the retained snapshots and space used. Snapshot space is required to use snapshots. Space can be purchased on the initial volume order or after the initial provisioning. Restoring the {{site.data.keyword.filestorage_short}} volume requires powering off all the virtual machines (VMs). The volume needs to be temporarily unmounted from the ESXi host to avoid any data corruption during the process. For more information, see the [snapshots](/docs/FileStorage?topic=FileStorage-snapshots) article.
 
    VMware&reg; environments are not aware of snapshots. The {{site.data.keyword.filestorage_short}} snapshot capability must not be confused with VMware&reg; snapshots. Any recovery that uses the {{site.data.keyword.filestorage_short}} snapshot feature must be handled from the [{{site.data.keyword.cloud}} console](/login){: external}.
    {: important}
@@ -153,7 +153,7 @@ For more information, see [vSphere Distributed Switch](/docs/vmwaresolutions?top
 ### Configuring static routing (Optional)
 {: #configurevmwarehost3}
 
-If you have a VMkernel port group for NFS storage, extra steps must be taken. By default, ESXi uses the VMkernel port that is on the same subnet as an NFS volume to mount the NFS volume. Since layer 3 routing is used to mount the NFS volume, ESXi must be forced to use the VMkernel port that was configured to mount the NFS volume. To use the correct port, a static route must be created to the storage array.
+If you have a VMkernel port group for NFS storage, you must take more steps. By default, ESXi uses the VMkernel port that is on the same subnet as an NFS volume to mount the NFS volume. Since layer 3 routing is used to mount the NFS volume, ESXi must be forced to use the VMkernel port that was configured to mount the NFS volume. To use the correct port, a static route must be created to the storage array.
 
 For more information, see [vSphere host static routing](/docs/vmwaresolutions?topic=vmwaresolutions-storage-infra-mgmt#storage-infra-mgmt-vsphere-routing), and [VMware vSphere 8.0 - Configure VMkernel Binding for NFS 3 Datastores](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-storage/working-with-datastores-in-vsphere-storage-environment/nfs-datastore-concepts-and-operations-in-vsphere-environment/configuring-the-nfs-datastore.html){: external}.
 

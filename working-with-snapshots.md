@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-06-08"
+lastupdated: "2026-11-30"
 
 keywords: File Storage for Classic, NFS, snapshots, snapshot schedule, manual snapshot, snapshot space, snapshot quota
 
@@ -360,9 +360,9 @@ To see whether the notifications are enabled, use the [`get_volume_snapshot_noti
 {: #changesnapshotspaceUI}
 {: ui}
 
-You might need to add snapshot space to a volume that didn't previously have any or might require extra snapshot space.
+You might need to add snapshot space to a volume that didn't previously have any or might require more snapshot space.
 
-Snapshot space can be increased. It can't be reduced. You can select a smaller amount of space until you determine how much space you need.
+Snapshot space can be increased. It can't be reduced. You can start with a lower amount of space until you determine how much space you need.
 {: important}
 
 Snapshot space is increased through **Storage** > **{{site.data.keyword.filestorage_short}}**.

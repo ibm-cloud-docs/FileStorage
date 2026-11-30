@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-06-08"
+lastupdated: "2026-11-30"
 
 keywords: File Storage for Classic, NFS, security, encryption
 
@@ -14,7 +14,7 @@ subcollection: FileStorage
 # Securing your data in {{site.data.keyword.filestorage_short}}
 {: #mng-data}
 
-Your data is protected with provider-managed encryption that's enabled by default at no extra cost and with no performance impact for all file storage volumes.
+Your data is protected with provider-managed encryption that's enabled by default at no cost and with no performance impact for all file storage volumes.
 {: shortdesc}
 
 The provider-managed encryption-at-rest feature uses the following industry standard protocols:

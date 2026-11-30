@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-07"
+lastupdated: "2026-11-30"
 
 keywords: File Storage for Classic, NFS, durability, availability, HA, high-availability, data loss, data integrity, uptime, five 9's, eleven 9's, data health, data corruption, data decay, encryption, security, integrity
 
@@ -46,7 +46,7 @@ The eleven 9's durability target applies within a single Availability Zone. To p
 ## High Availability
 {: #storavailability}
 
-{{site.data.keyword.filestorage_short}} is designed to achieve 99.999% (five 9's) availability through enterprise-grade hardware and redundant architecture. Data is stored across multiple physical disks on high-availability (HA) paired nodes. Each storage node maintains multiple paths to both its own Solid-State Drives (SSDs) and its partner node's SSDs. This multi-path configuration helps ensure continued operation during path failures or controller failures, as nodes can access partner disks for uninterrupted service. The system can lose multiple disks in the cluster simultaneously without degrading customer performance or risking data loss. Redundant network ports and paths provide extra protection against network failures.
+{{site.data.keyword.filestorage_short}} is designed to achieve 99.999% (five 9's) availability through enterprise-grade hardware and redundant architecture. Data is stored across multiple physical disks on high-availability (HA) paired nodes. Each storage node maintains multiple paths to both its own Solid-State Drives (SSDs) and its partner node's SSDs. This multi-path configuration helps ensure continued operation during path failures or controller failures, as nodes can access partner disks for uninterrupted service. The system can lose multiple disks in the cluster simultaneously without degrading customer performance or risking data loss. Redundant network ports and paths provide more protection against network failures.
 
 ## Encryption
 {: #storencryption}

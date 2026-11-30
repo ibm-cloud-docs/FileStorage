@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-11-30"
 
 keywords: File Storage for Classic, encryption, security, provisioning, limitations, NFS
 
@@ -136,7 +136,7 @@ IOPS is enforced at the volume level. Said differently, two hosts connected to a
 {: faq}
 {: support}
 
-No, {{site.data.keyword.cloud_notm}} does not guarantee a minimum IOPS value. IOPS (input/output operations per second) are driven by the compute host where the file storage is mounted, not by the storage itself. The storage volume has an upper IOPS limit and a throughput limit based on your provisioned configuration. These are maximum thresholds, not minimum guarantees.
+No, {{site.data.keyword.cloud_notm}} does not guarantee a minimum IOPS value. IOPS (input/output operations per second) are driven by the compute host where the file storage is mounted, not by the storage itself. The storage volume has a maximum IOPS limit and a throughput limit based on your provisioned configuration. These are maximum thresholds, not minimum guarantees.
 
 When you provision a {{site.data.keyword.filestorage_short}} volume, you select an IOPS tier (for Endurance) or specify a custom IOPS value (for Performance). This value represents the maximum IOPS that the volume can handle. The actual IOPS that you experience depends on your application's workload and the I/O operations that your compute host generates.
 
@@ -367,7 +367,7 @@ All Block and {{site.data.keyword.filestorage_short}} services are thin-provisio
 {: #staasV2migration}
 {: faq}
 
-You might notice that your Storage volumes are now billed as "Endurance Storage Service" or "Performance Storage Service" instead of "Enterprise Storage". You might also have new options in the console, such as the ability to adjust IOPS or increase capacity. {{site.data.keyword.cloud}} strives to continuously improve storage capabilities. As hardware gets upgraded in the data centers, storage volumes that are in those data centers are also upgraded to use all enhanced features. The price that you pay for your Storage volume does not change with this upgrade.
+You might notice that your Storage volumes are now billed as **Endurance Storage Service** or **Performance Storage Service** instead of **Enterprise Storage**. You might also have new options in the console, such as the ability to adjust IOPS or increase capacity. {{site.data.keyword.cloud}} strives to continuously improve storage capabilities. As hardware gets upgraded in the data centers, storage volumes that are in those data centers are also upgraded to use all enhanced features. The price that you pay for your Storage volume does not change with this upgrade.
 
 ## How durable is {{site.data.keyword.filestorage_short}}?
 {: #stordurabilityfaq}
@@ -429,7 +429,7 @@ For more information about duplicates, see [Creating and managing duplicate volu
 {: #duplicateconversion}
 {: faq}
 
-The conversion process can take some time to complete. The bigger the volume, the longer it takes to convert it. In a 12-TB volume, it might take 24 hours. You can check on the progress in the console or from the CLI.
+The conversion process can take some time to complete. The more capacity a volume has, the longer the conversion takes. In a 12-TB volume, it might take 24 hours. You can check on the progress in the console or from the CLI.
 
 - In the console, go to [Classic Infrastructure](/gen1/infrastructure/devices){: external}. Click **Storage** > **{{site.data.keyword.filestorage_short}}**, then locate the volume in the list. The conversion status is displayed on the Overview page.
 

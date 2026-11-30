@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-20"
+lastupdated: "2026-11-30"
 
 keywords: File Storage for Classic, NFS, duplicate volume
 
@@ -309,7 +309,7 @@ If the duplicate volume is independent, you can stop a running refresh operation
 4. Check the box to confirm that you want to proceed with the conversion.
 5. Click **Yes**.
 
-The conversion process can take some time to complete. The bigger the volume is, the longer it takes to convert it. You can view the status of the process on the volume details page under the **Duplicate conversion status** header.
+The conversion process can take some time to complete. The more capacity a volume has, the longer the conversion takes. You can view the status of the process on the volume details page under the **Duplicate conversion status** header.
 
 ## Updating data on the duplicate from the parent volume from the CLI
 {: #refreshindependentvol}
@@ -371,7 +371,7 @@ OK
 ```
 {: codeblock}
 
-The conversion process can take some time to complete. The bigger the volume is, the longer it takes to convert it.
+The conversion process can take some time to complete. The more capacity a volume has, the longer the conversion takes.
 
 For more information about all of the parameters that are available for this command, see [ibmcloud sl file volume-convert](/docs/cli?topic=cli-sl-file-storage-service#sl_file_volume_convert){: external}.
 
@@ -385,7 +385,7 @@ slcli file volume-convert <dependent-vol-id>
 ```
 {: pre}
 
-The conversion process can take some time to complete. The bigger the volume is, the longer it takes to convert it. Use the following command to check on the progress.
+The conversion process can take some time to complete. The more capacity a volume has, the longer the conversion takes. Use the following command to check on the progress.
 
 ```sh
 slcli file duplicate-convert-status <dependent-vol-id>

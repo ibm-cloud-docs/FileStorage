@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-06-16"
+lastupdated: "2026-11-30"
 
 keywords: File Storage for Classic, modify volume, NFS, File Storage, expand capacity
 
@@ -55,7 +55,7 @@ You can't change the file share to a smaller size after you expand its capacity.
 4. Review your selection and the new pricing. Click **Modify**.
 5. Your new storage allocation is available in a few minutes.
 
-Unmount, then mount the modified volume, so the OS can recognize the extra storage space.
+Unmount, then mount the modified volume, so the OS can recognize the expanded storage space.
 {: tip}
 
 ## Resizing storage from the CLI
@@ -70,7 +70,7 @@ Before you begin, decide on the CLI client that you want to use.
 ### Resizing a file share from the IBMCLOUD CLI
 {: #resizingstepsICCLI}
 
-You can increase the capacity of a volume by using the `ibmcloud sl file volume-modify` command. The following example modifies a file share by specifying a new, bigger capacity.
+You can increase the capacity of a volume by using the `ibmcloud sl file volume-modify` command. The following example modifies a file share by specifying a new, increased capacity.
 
 ```sh
 ibmcloud sl file volume-modify 12345678 --new-size 1000
@@ -120,7 +120,7 @@ Options:
 ```
 {: codeblock}
 
-Unmount, then mount the modified volume, so the OS can recognize the extra storage space.
+Unmount, then mount the modified volume, so the OS can recognize the expanded storage space.
 {: tip}
 
 ## Resizing storage with the API
@@ -202,7 +202,7 @@ For more information about the SLAPI, see the [SLDN](http://sldn.softlayer.com/r
    ```
    {: codeblock}
 
-Unmount, then mount the modified volume, so the OS can recognize the extra storage space.
+Unmount, then mount the modified volume, so the OS can recognize the expanded storage space.
 {: tip}
 
 
@@ -236,7 +236,7 @@ resource "ibm_storage_file" "fs_performance" {
 
 For more information about the arguments and attributes, see [ibm_storage_file](https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/storage_file){: external}.
 
-Unmount, then mount the modified volume, so the OS can recognize the extra storage space.
+Unmount, then mount the modified volume, so the OS can recognize the expanded storage space.
 {: tip}
 
 
