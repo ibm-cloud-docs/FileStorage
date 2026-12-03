@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-10-08"
+lastupdated: "2026-12-03"
 
 keywords: File Storage for Classic, NFS, authorizing hosts, revoke access, grant access, view authorizations
 
@@ -256,7 +256,7 @@ Options:
 {: support}
 {: api}
 
-To authorize hosts to access your file volume, you can use the [`authorize_host_to_volume` method](https://softlayer-python.readthedocs.io/en/latest/api/managers/SoftLayer.managers.FileStorageManager/#SoftLayer.managers.FileStorageManager.authorize_host_to_volume){: external} in the API Python Client. You have to specify the `volume_id` and the compute hosts by providing one of the following parameters: `hardware_ids` (for bare metal servers),`virtual_guest_ids` (for virtual server instances), `ip_address_ids`, `subnet_ids`.The request returns an array of `SoftLayer_Network_Storage_Allowed_Host` objects that have access to the specified volume.
+To authorize hosts to access your file volume, you can use the [`authorize_host_to_volume` method](https://softlayer-python.readthedocs.io/en/latest/api/managers/SoftLayer.managers.FileStorageManager/#SoftLayer.managers.FileStorageManager.authorize_host_to_volume){: external} in the API Python Client. You have to specify the `volume_id` and the compute hosts by providing one of the following parameters: `hardware_ids` (for bare metal servers),`virtual_guest_ids` (for virtual server instances), `ip_address_ids`, `subnet_ids`. The request returns an array of `SoftLayer_Network_Storage_Allowed_Host` objects that have access to the specified volume.
 
 ### Authorizing the host with Terraform
 {: #authhostterraform}

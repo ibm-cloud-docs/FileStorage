@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-06-08"
+lastupdated: "2026-12-03"
 
 keywords: File Storage for Classic, NFS, replication, duplication, synchronous, replica schedule, replica space, disaster recovery
 
@@ -221,7 +221,7 @@ List existing replicant volumes for a file volume with the following command.
 {: #replicalistAPI}
 {: api}
 
-To list the replica volumes that are related to the primary volume, use the [`get_replication_partners`method](https://softlayer-python.readthedocs.io/en/latest/api/managers/SoftLayer.managers.FileStorageManager/#SoftLayer.managers.FileStorageManager.get_replication_partners){: external} and specify the primary `volume_id`. A successful response presents the list of replica volumes of the specified volume.
+To list the replica volumes that are related to the primary volume, use the [`get_replication_partners` method](https://softlayer-python.readthedocs.io/en/latest/api/managers/SoftLayer.managers.FileStorageManager/#SoftLayer.managers.FileStorageManager.get_replication_partners){: external} and specify the primary `volume_id`. A successful response presents the list of replica volumes of the specified volume.
 
 ## Editing the Replication Schedule in the console
 {: #editreplicaschedule}
