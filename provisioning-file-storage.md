@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-07-20"
+lastupdated: "2026-12-04"
 
 keywords: File Storage for Classic, NFS, provisioning, ordering, order file share, provision file volume, duplicate, cloning, replication, mount storage, NFS share
 
@@ -50,7 +50,7 @@ By default, you can provision a combined total of 700 {{site.data.keyword.filest
 {: #orderingFileStorageUI}
 {: ui}
 
-1. Log in to the [{{site.data.keyword.cloud}} catalog](https://{DomainName}/catalog){: external} and click **Storage**. Then, select {{site.data.keyword.filestorage_short}}. Click **Create**.
+1. Log in to the [{{site.data.keyword.cloud}} catalog](/catalog){: external} and click **Storage**. Then, select {{site.data.keyword.filestorage_short}}. Click **Create**.
 2. Select your deployment location (region, location, zone).
    - Make sure that the new file share is added in the same location as the Compute host or hosts that you have.
 3. Billing. You can choose between Monthly or Hourly Billing.
@@ -149,7 +149,7 @@ You must specify the following parameters for a successful order.
 :   Size of optional snapshot space, if snapshot space is also to be ordered. Snapshot size can be 0, 5, 10, 20. None if not ordered.
 
 `service_offering`
-:   Requested storage product package to use in the order ("storage_as_a_service").
+:   Requested storage product package to use in the order (`storage_as_a_service`).
 
 `hourly_billing_flag`
 :   Billing type, monthly (False) or hourly (True), default to monthly.
@@ -272,7 +272,7 @@ When your provisioning request is complete, authorize your hosts to access the n
 ## Disaster recovery considerations
 {: #DRconsider}
 
-To avoid data-loss and to ensure business continuity, consider replicating your servers and storage in another data center. Replication keeps your data in sync in two different locations based on your snapshot schedule. For more information, see [Replicating data](/docs/FileStorage?topic=FileStorage-replication).
+To avoid data-loss and to help ensure business continuity, consider replicating your servers and storage in another data center. Replication keeps your data in sync in two different locations based on your snapshot schedule. For more information, see [Replicating data](/docs/FileStorage?topic=FileStorage-replication).
 
 If you want to clone your volume, see [Creating and managing independent duplicate volumes](/docs/FileStorage?topic=FileStorage-duplicatevolume). Duplicate volumes can be managed independently and refreshed with data from the original volume on demand.
 
