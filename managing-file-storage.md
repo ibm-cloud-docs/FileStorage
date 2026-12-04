@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-04"
 
 keywords: File Storage for Classic, NFS, authorizing hosts, revoke access, grant access, view authorizations
 
@@ -99,7 +99,7 @@ Example::
 {: #managestorage-view-api}
 {: api}
 
-To retrieve the list of {{site.data.keyword.filestorage_short}} volumes with the API, you can use the [`list_file_volumes` method](https://softlayer-python.readthedocs.io/en/latest/api/managers/SoftLayer.managers.FileStorageManager/#SoftLayer.managers.FileStorageManager.list_file_volumes){: external} and filter the results with the parameters `datacenter`, `storage_type` (Endurance or Performance) and `order`. The request returns a list of file volumes with details.
+To retrieve the list of {{site.data.keyword.filestorage_short}} volumes with the API, you can use the [`list_file_volumes` method](https://softlayer-python.readthedocs.io/en/latest/api/managers/SoftLayer.managers.FileStorageManager/#SoftLayer.managers.FileStorageManager.list_file_volumes){: external} and filter the results with the parameters `datacenter`, `storage_type` (Endurance or Performance), and `order`. The request returns a list of file volumes with details.
 
 You can also use curl commands like the following example to query various aspects of the storage volume. This example returns the number of bytes that are currently used.
 

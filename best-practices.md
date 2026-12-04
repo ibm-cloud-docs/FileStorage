@@ -48,7 +48,7 @@ To achieve maximum IOPS, adequate network resources need to be in place.
 
    If your workload is dominated by interactive applications, users can experience sluggish performance of databases with many I/O operations. In such environments, read operations happen significantly more often than write operations, and applications are more likely to be waiting to read data. You can check the default IO scheduler settings and try different schedulers to optimize for your specific workload.
 
-* **[Enable Jumbo Frames](/docs/FileStorage?topic=FileStorage-jumboframes) and configure them to be the same on the entire network path** from source device > switch > router > switch > target device. If the entire chain isn't set the same, it defaults to the lowest setting along the chain. {{site.data.keyword.cloud}} has network devices set to 9,000 currently. For best performance, all customer devices need to be set to the same 9,000 value.
+* **[Enable Jumbo Frames](/docs/FileStorage?topic=FileStorage-jumboframes) and configure them to be the same on the entire network path** from source device > switch > router > switch > target device. If the entire chain isn't set the same, the system applies the minimum value that's detected within the chain. {{site.data.keyword.cloud}} has network devices set to 9,000 currently. For best performance, all customer devices need to be set to the same 9,000 value.
 
    Setting MTU to 9000 on your host has the following benefits:
     - Data can be transmitted in fewer frames.
