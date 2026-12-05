@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-05"
 
 keywords: File Storage for Classic, encryption, security, provisioning, limitations, NFS
 
@@ -95,7 +95,7 @@ You can also create a duplicate of your share and cancel the parent share. For m
 
 If you are considering a broader migration to {{site.data.keyword.vpc_short}}, see [Migrating data from IBM Cloud classic infrastructure to VPC](/docs/classic-to-vpc?topic=classic-to-vpc-data-migration-classic-to-vpc).
 
-## I cancelled my {{site.data.keyword.filestorage_short}} volume "immediately", but it's still visible in the console. Why is it not deleted?
+## I canceled my {{site.data.keyword.filestorage_short}} volume "immediately", but it's still visible in the console. Why is it not deleted?
 {: #24hrreclaimperiod}
 {: faq}
 {: support}
@@ -136,7 +136,7 @@ IOPS is enforced at the volume level. Said differently, two hosts connected to a
 {: faq}
 {: support}
 
-No, {{site.data.keyword.cloud_notm}} does not guarantee a minimum IOPS value. IOPS (input/output operations per second) are driven by the compute host where the file storage is mounted, not by the storage itself. The storage volume has a maximum IOPS limit and a throughput limit based on your provisioned configuration. These are maximum thresholds, not minimum guarantees.
+No, {{site.data.keyword.cloud_notm}} does not guarantee a minimum IOPS value. IOPS (input/output operations per second) are driven by the compute host where the file storage is mounted, not by the storage itself. The storage volume has a maximum IOPS limit and a throughput limit based on your provisioned configuration. These values are maximum thresholds, not minimum guarantees.
 
 When you provision a {{site.data.keyword.filestorage_short}} volume, you select an IOPS tier (for Endurance) or specify a custom IOPS value (for Performance). This value represents the maximum IOPS that the volume can handle. The actual IOPS that you experience depends on your application's workload and the I/O operations that your compute host generates.
 
@@ -146,7 +146,7 @@ The storage system can throttle data traffic based on two factors:
 
 If your application uses an I/O size larger than the nominal 16 KB, the throughput limit is reached before the IOPS limit. For example, with a 6000 IOPS volume:
 - At 16 KB I/O size: You can achieve 6000 IOPS (~93.75 MB/sec throughput)
-- At 32 KB I/O size: Throughput limit is reached at 3000 IOPS (~93.75 MB/sec throughput)
+- At 32 KB I/O size: The throughput limit is reached at 3000 IOPS (~93.75 MB/sec throughput)
 
 For more information about how I/O size affects performance, see [What happens when I use a smaller IO size for measuring performance?](#smallblock)
 
@@ -220,7 +220,7 @@ Customers with special requirements for compliance such as NIST 800-88 Guideline
 
 The cancellation process for this storage device is in progress so the Cancel action is no longer available. The volume remains visible for at least 24 hours until it is reclaimed. The UI indicates that it's inactive and the status "Cancellation pending" is displayed. The minimum 24-hour waiting period gives you a chance to void the cancellation request if needed.
 
-Before canceling a volume, use the [pre-deletion checklist](/docs/FileStorage?topic=FileStorage-decommissioning-file-storage#file-storage-deletion-checklist) to verify the volume is safe to delete.
+Before you cancel a volume, use the [pre-deletion checklist](/docs/FileStorage?topic=FileStorage-decommissioning-file-storage#file-storage-deletion-checklist) to verify the volume is safe to delete.
 
 ## I accidentally deleted my volume, what can I do to get it back?
 {: faq}
@@ -429,7 +429,7 @@ For more information about duplicates, see [Creating and managing duplicate volu
 {: #duplicateconversion}
 {: faq}
 
-The conversion process can take some time to complete. The more capacity a volume has, the longer the conversion takes. In a 12-TB volume, it might take 24 hours. You can check on the progress in the console or from the CLI.
+The conversion process can take some time to complete. The more capacity that a volume has, the longer the conversion takes. In a 12-TB volume, it might take 24 hours. You can check on the progress in the console or from the CLI.
 
 - In the console, go to [Classic Infrastructure](/gen1/infrastructure/devices){: external}. Click **Storage** > **{{site.data.keyword.filestorage_short}}**, then locate the volume in the list. The conversion status is displayed on the Overview page.
 
