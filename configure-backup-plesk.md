@@ -2,7 +2,7 @@
 
 copyright:
   years: 2018, 2026
-lastupdated: "2026-08-11"
+lastupdated: "2026-12-08"
 
 keywords: File Storage for Classic, NFS, Plesk, backups
 
@@ -17,7 +17,7 @@ subcollection: FileStorage
 Configure {{site.data.keyword.filestorage_full}} as an NFS backup target for Plesk on Linux by mounting the volume and redirecting the Plesk dump directory.
 {: shortdesc}
 
-For more information, see [(Plesk for Linux) Storing backups and website files on a remote server by using NFS](https://docs.plesk.com/en-US/obsidian/administrator-guide/backing-up-and-restoration/plesk-for-linux-storing-backups-and-website-files-on-a-remote-server-using-nfs.80016/){: external}.
+For more information, see [(Plesk for Linux) Storing backups and website files on a remote server by using NFS](https://docs.plesk.com/en/administrator-documentation/files/backups-and-restoration/plesk-for-linux-storing-backups-and-website-files-on-a-remote-server-using-nfs/){: external}.
 {: tip}
 
 1. Connect to the host through SSH.
