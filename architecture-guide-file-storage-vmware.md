@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-08"
 
 keywords: Classic File Storage, provisioning File Storage for VMware, NFS, File Storage, vmware,
 
@@ -180,7 +180,7 @@ The same IP address as it can be used for mounting the volume in the next step. 
 Configure the Advanced settings that are required for ESXi hosts that want to mount NFS storage.
 
 1. Review the table of [Advanced configuration parameters](/docs/vmwaresolutions?topic=vmwaresolutions-storage-settings#storage-settings-adv-config-param).
-2. Follow the steps to configure these advance settings in the vSphere Client or from the vSphere PowerCLI as they are described in Broadcom's [ESXi Advanced System Settings](https://ibm-iaas.atlassian.net/browse/CFD-11745#:~:text=Public%20TechDocs%20URL%3A-,ESXi%20Advanced%20System%20Settings,-%5B1%5D){: external}.
+2. Follow the steps to configure these advance settings in the vSphere Client or from the vSphere PowerCLI as they are described in Broadcom's [ESXi Advanced System Settings](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-security/securing-esxi-hosts/general-security-recommendations/advanced-system-settings.html){: external}.
 
 ## Creating the VMware&reg; datastore
 {: #mountNFSonESXI}
